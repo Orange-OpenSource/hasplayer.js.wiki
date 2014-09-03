@@ -1,6 +1,6 @@
 Menu
 
-* [Releases Notes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Releases Notes)
+* [Releases Notes](https://github.com/Orange-OpenSource/hasplayer.js/wiki/Releases Notes)
 
 ### Presentation
 hasplayer.js is a project based on dash.js project. Its objective is to extend the dash.js player in order to provide the support of other adaptive http streaming protocols such as Microsoft Smooth Streaming protocol.
