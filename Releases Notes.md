@@ -1,4 +1,4 @@
-### Release Notes v1.1.0 (on development)
+### Release Notes v1.1.1
 * Based on dash.js v1.2.0 (see dash.js release notes)
 * Simplified BufferController with sequential segments downloading
 * Optimized and simplified live edge searching
