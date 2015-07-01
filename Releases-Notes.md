@@ -1,4 +1,4 @@
-### Release Notes v1.2.0 ## (2015/07/01)
+### Release Notes v1.2.0 (2015/07/01)
 * HLS support
 * EME support refactoring with multiple versions support (taken from dash.js project)
 * PlayReady to Widevine content protection conversion (requires coordination between PlayReady and Widevine licensers)
