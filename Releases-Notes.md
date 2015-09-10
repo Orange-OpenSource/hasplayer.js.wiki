@@ -1,3 +1,10 @@
+### Release Notes v1.2.1 (2015/09/11)
+* Enable keeping ABR bandwidth conditions when loading new stream
+* Optimized ABR rules according to buffering state of the video player
+* Add support for default audio/text language to be selected at startup
+* Autoplay management accross all platforms (mainly for Android devices)
+* Bugs fixing (seek, MSS segments processing, Edge support...)
+
 ### Release Notes v1.2.0 (2015/07/01)
 * HLS support
 * EME support refactoring with multiple versions support (taken from dash.js project)
