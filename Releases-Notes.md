@@ -1,4 +1,4 @@
-### Release Notes v1.2.1 (2015/09/11)
+### Release Notes v1.2.1 (2015/09/14)
 * Enable keeping ABR bandwidth conditions when loading new stream
 * Optimized ABR rules according to buffering state of the video player
 * Add support for default audio/text language to be selected at startup
