@@ -1,3 +1,18 @@
+### Release Notes v1.2.6 (2016/01/14)
+* EME support updated from dash.js
+* Add MediaKeySession persistance within MediaPlayer instance (useful for chrome that do not support persistance natively)
+* Enhance playback startup time (zapping time)
+* Robust resetting process
+* Optimize MSS to DASH manifest transcoding
+* Add segment dowloading abandonment functionality in case of drop bandwidth
+* Refactor tracks language switching
+* Refactor Error events and add Warning events
+* Report HTTP status code when manifest/segment/license downloading fails
+* Report error code contained in licenser server response body
+* Segment download error robustness (automatic session reload when buffer becomes underflow)
+* Switch off/on text track downloading when subtitles are disabled/enabled
+* And many bugs fixing
+
 ### Release Notes v1.2.1 (2015/09/14)
 * Enable keeping ABR bandwidth conditions when loading new stream
 * Optimized ABR rules according to buffering state of the video player
