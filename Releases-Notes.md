@@ -6,7 +6,7 @@
 * Optimize MSS to DASH manifest transcoding
 * Add segment dowloading abandonment functionality in case of drop bandwidth
 * Refactor tracks language switching
-* Refactor Error events and add Warning events
+* Refactor error events and add warning events
 * Report HTTP status code when manifest/segment/license downloading fails
 * Report error code contained in licenser server response body
 * Segment download error robustness (automatic session reload when buffer becomes underflow)
