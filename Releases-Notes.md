@@ -1,3 +1,5 @@
+### Release Notes v1.2.7 (2016/04/01)
+
 ### Release Notes v1.2.6 (2016/01/14)
 * EME support updated from dash.js
 * Add MediaKeySession persistance within MediaPlayer instance (useful for chrome that do not support persistance natively)
