@@ -1,9 +1,9 @@
 ### Release Notes v1.2.7 (2016/04/01)
 * Bugs fixing:
-** HLS support on Firefox
-** Correct seeking and live start time management (BufferController's working time handling, seek to removed buffer ranges, etc)
-** TTML parsing and VTT cues buffering management
-** Correct manifest download error in case of automatic session reloading 
+  - HLS support on Firefox
+  - Correct seeking and live start time management (BufferController's working time handling, seek to removed buffer ranges, etc)
+  - TTML parsing and VTT cues buffering management
+  - Correct manifest download error in case of automatic session reloading 
 * Add DVR support
 * Add trick mode support (fast forward and rewind)
 * Add retry for HLS variants streams playlists requests
