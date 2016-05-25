@@ -1,3 +1,11 @@
+### Release Notes v1.3.0 (2016/05/25)
+* Refactored and enriched MediaPlayer API
+* Add MediaPlayer plugins framework
+* Add new ABR rule considering dropped frames
+* DVR mode enhancement for MSS with FrgmentInfo requests to keep DVR window up to date
+* Corrected VOD streams management (no manifest refresh while switching tracks, ...)
+* Build: use gulp framework (instead of grunt)
+
 ### Release Notes v1.2.7 (2016/04/01)
 * Bugs fixing:
   - HLS support on Firefox
