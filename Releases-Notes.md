@@ -11,6 +11,7 @@
 * - Crash in HLS demultiplexing when no audio packet in stream
 * - MANIFEST_ERR_PARSE (instead of DOWNLOAD_ERR_MANIFEST) when failed to download HLS variant stream playlist
 * - Byte-range requests for DASH contents
+* - Support for unknown MP4 boxes
 
 ### Release Notes v1.2.7 (2016/04/01)
 * Bugs fixing:
