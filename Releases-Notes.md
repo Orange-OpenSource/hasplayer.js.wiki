@@ -5,6 +5,12 @@
 * DVR mode enhancement for MSS with FrgmentInfo requests to keep DVR window up to date
 * Corrected VOD streams management (no manifest refresh while switching tracks, ...)
 * Build: use gulp framework (instead of grunt)
+* Add new errors for HLS demultiplexing errors ('HLS_DEMUX_ERROR')
+* Bugs fixing:
+* - Mute state reset when load a new stream
+* - Crash in HLS demultiplexing when no audio packet in stream
+* - MANIFEST_ERR_PARSE (instead of DOWNLOAD_ERR_MANIFEST) when failed to download HLS variant stream playlist
+* - Byte-range requests for DASH contents
 
 ### Release Notes v1.2.7 (2016/04/01)
 * Bugs fixing:
