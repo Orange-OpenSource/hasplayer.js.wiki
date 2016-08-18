@@ -2,30 +2,31 @@
 * DVR: disable seeking within buffering window before live edge
 * Add 'startTime' parameter in input stream to enable playback start at given time
 * Bugs fixing:
-* - Fix stop playing when buffer reached on IE11 and Edge
-* - Fix DVR window range update when paused
-* - Fix regression on 'ended' event firing
-* - Fast zapping error (consolidate load and reset process)
-* - Correct ABR rules in case of aborted or abandoned requests
-* - Patch for Safari which faces an issue with MSE buffer removing
-* - Correct display of subtitles on multiple lines
-* - Correct display of subtitles with no layout and style
-* - External TTML subtitles file management
-* - TTML style parsing
-* - Correct regression on abandon request rule
-* - Correct 'ended' event detection when trick mode is enabled
-* - Correct PlayReady CDM data to disable proactive (pre-delivery) license acquisition
+  - Fix stop playing when buffer reached on IE11 and Edge
+  - Fix DVR window range update when paused
+  - Fix regression on 'ended' event firing
+  - Fast zapping error (consolidate load and reset process)
+  - Correct ABR rules in case of aborted or abandoned requests
+  - Patch for Safari which faces an issue with MSE buffer removing
+  - Correct display of subtitles on multiple lines
+  - Correct display of subtitles with no layout and style
+  - External TTML subtitles file management
+  - TTML style parsing
+  - Correct regression on abandon request rule
+  - Correct 'ended' event detection when trick mode is enabled
+  - Correct PlayReady CDM data to disable proactive (pre-delivery) license acquisition
+
 ### Release Notes v1.3.1 (2016/06/08)
-* - Add support for subtitles in external xml file
+* Add support for subtitles in external xml file
 * Bugs fixing:
-* - Regression on IE11 (player on failure)
-* - Correct issue for multi-lines subtitles
-* - No error raised when empty challenge received from CDM
-* - MANIFEST_ERR_NO_VIDEO/AUDIO raised even if video/audio track in manifest
-* - Regression on stream reset process that locks the player
-* - Missing HTTP status code when raising DOWNLOAD_ERR_CONTENT
-* - 'ended' event may not be raised on <video> element when reaching end of stream
-* - Byte-range requests for DASH
+  - Regression on IE11 (player on failure)
+  - Correct issue for multi-lines subtitles
+  - No error raised when empty challenge received from CDM
+  - MANIFEST_ERR_NO_VIDEO/AUDIO raised even if video/audio track in manifest
+  - Regression on stream reset process that locks the player
+  - Missing HTTP status code when raising DOWNLOAD_ERR_CONTENT
+  - 'ended' event may not be raised on <video> element when reaching end of stream
+  - Byte-range requests for DASH
 
 ### Release Notes v1.3.0 (2016/05/25)
 * Refactored and enriched MediaPlayer API
@@ -36,11 +37,11 @@
 * Build: use gulp framework (instead of grunt)
 * Add new errors for HLS demultiplexing errors ('HLS_DEMUX_ERROR')
 * Bugs fixing:
-* - Mute state reset when load a new stream
-* - Crash in HLS demultiplexing when no audio packet in stream
-* - MANIFEST_ERR_PARSE (instead of DOWNLOAD_ERR_MANIFEST) when failed to download HLS variant stream playlist
-* - Byte-range requests for DASH contents
-* - Support for unknown MP4 boxes
+  - Mute state reset when load a new stream
+  - Crash in HLS demultiplexing when no audio packet in stream
+  - MANIFEST_ERR_PARSE (instead of DOWNLOAD_ERR_MANIFEST) when failed to download HLS variant stream playlist
+  - Byte-range requests for DASH contents
+  - Support for unknown MP4 boxes
 
 ### Release Notes v1.2.7 (2016/04/01)
 * Bugs fixing:
