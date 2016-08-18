@@ -1,4 +1,5 @@
 ### Release Notes v1.4.0 (2016/08/18)
+* Automatic building, deployment and functional testing (based on Travis and BrowserStack)
 * DVR: disable seeking within buffering window before live edge
 * Add 'startTime' parameter in input stream to enable playback start at given time
 * Bugs fixing:
