@@ -1,4 +1,18 @@
-Version 1.6.0 has been released (on master branch).
+Version 1.8.0 has been released (on master branch).
+
+### Release Notes v1.8.0 (2017/01/23)
+- Implements license persistence at application layer (protection model 21Jan2015) according to player configuration (by default no license persistence)
+- [MSS] Add support for MSS static streams starting at t > 0 (live delinearization use case)
+- [HLS] Add support for HLSv5 streams (multiple audio/subtitle tracks/streams)
+- [HLS] Add support for VTT subtitles
+- [HLS] Add support for DVR mode
+- Provide absolute program date/time (if available) for DVR window range (see MediaPlayer.getDVRWindowRange())
+- Bugs fixing:
+    - [MSS] Correct 'IsLive' parameter parsing in case
+    - [MSS] Fix use case where 'FourCC' field is an empty string
+    - [HLS] Fix regression on MPEGTS packets demultiplexing
+    - [HLS] Correct H.264 SPS parsing to retrieve video's width and height values
+
 ### Release Notes v1.6.0 (2016/10/04)
 * Handle Firefox's MSE and <video> timestamping based on CTS/PTS (and not DTS like on other browsers)
 * Add 'subType' information for tracks (MediaPlayer.getTracks()) to differentiate HoH subtitles
