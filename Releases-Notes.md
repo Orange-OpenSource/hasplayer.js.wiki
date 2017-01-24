@@ -1,5 +1,3 @@
-Version 1.8.0 has been released (on master branch).
-
 ### Release Notes v1.8.0 (2017/01/23)
 * Implements license persistence at application layer (protection model 21Jan2015) according to player configuration (by default no license persistence)
 * [MSS] Add support for MSS static streams starting at t > 0 (live delinearization use case)
@@ -27,7 +25,6 @@ Version 1.8.0 has been released (on master branch).
   - Stops Smooth Streaming DVR FragmentInfo requests in case of session reloading
   - Fix TTML origin management if set on main div
   - Correct TTML showbackground management to keep text alignment value
-- toto
 
 ### Release Notes v1.6.0 (2016/10/04)
 * Handle Firefox's MSE and <video> timestamping based on CTS/PTS (and not DTS like on other browsers)
