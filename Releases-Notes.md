@@ -28,6 +28,7 @@ Version 1.8.0 has been released (on master branch).
   - Fix TTML origin management if set on main div
   - Correct TTML showbackground management to keep text alignment value
 
+
 ### Release Notes v1.6.0 (2016/10/04)
 * Handle Firefox's MSE and <video> timestamping based on CTS/PTS (and not DTS like on other browsers)
 * Add 'subType' information for tracks (MediaPlayer.getTracks()) to differentiate HoH subtitles
