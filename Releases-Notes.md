@@ -14,6 +14,7 @@
 ### Release Notes v1.7.0 (2016/11/28)
 * Add support for TTML origin defined with field 'c'
 * Bugs fixing:
+  - Fix compatibility issue with Smooth streaming Streams in CENC/PIFF1.3 format
 
 
 ### Release Notes v1.6.0 (2016/10/04)
