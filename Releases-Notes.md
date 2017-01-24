@@ -15,6 +15,9 @@
 * Add support for TTML origin defined with field 'c'
 * Bugs fixing:
   - Fix compatibility issue with Smooth streaming Streams in CENC/PIFF1.3 format
+  - Fix subtitles being displayed by Firefox when using external display mode
+  - Fix issue on image subtitles display
+  - Fix namespace resolution for subtitles XML files
 
 
 ### Release Notes v1.6.0 (2016/10/04)
