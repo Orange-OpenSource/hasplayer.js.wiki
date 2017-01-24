@@ -18,7 +18,7 @@
   - Fix subtitles being displayed by Firefox when using external display mode
   - Fix issue on image subtitles display
   - Fix namespace resolution for subtitles XML files
-  - Remove subtitles external div size setting (to be set by webapp)
+  - Remove subtitles external <div> size setting (to be set by webapp)
   - Workaround for missing 'cueExit' event not sent by Firefox when seeking
   - Fix issue on track selection among tracks with identical language
   - Correct FragmentInfo requests scheduling in Smooth Streaming DVR mode
@@ -27,7 +27,7 @@
   - Correct TTML showbackground management to keep text alignment value
 
 ### Release Notes v1.6.0 (2016/10/04)
-* Handle Firefox's MSE and <video> timestamping based on CTS/PTS (and not DTS like on other browsers)
+* Handle Firefox's MSE and \<video\> timestamping based on CTS/PTS (and not DTS like on other browsers)
 * Add 'subType' information for tracks (MediaPlayer.getTracks()) to differentiate HoH subtitles
 * Add configuration parameter 'liveDelay' (that enables to get around 412 precondition failed errors raised by some MSS streaming servers)
 * Add support for subtitles as images
