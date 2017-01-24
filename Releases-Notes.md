@@ -40,7 +40,7 @@
   - Fix KEY_ERR_OUTPUT ('output-restricted') error not raised when restarting (stop then play) a stream
   - Fix HLS sessions reloading when some segment download failed
   - Fix potential incorrect seeking to another previously buffered range
-  - Fix 'ended' event not raised when playing was started at time > 0
+  - Fix 'ended' event not raised when playing was started at time 0
   - Fix ABR resetting when trick mode was previously enabled
 
 ### Release Notes v1.5.0 (2016/09/07)
