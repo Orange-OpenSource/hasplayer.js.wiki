@@ -27,6 +27,7 @@ Version 1.8.0 has been released (on master branch).
   - Stops Smooth Streaming DVR FragmentInfo requests in case of session reloading
   - Fix TTML origin management if set on main div
   - Correct TTML showbackground management to keep text alignment value
+- toto
 
 ### Release Notes v1.6.0 (2016/10/04)
 * Handle Firefox's MSE and <video> timestamping based on CTS/PTS (and not DTS like on other browsers)
