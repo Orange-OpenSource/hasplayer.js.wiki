@@ -1,6 +1,6 @@
 Menu
 
-* [Releases Notes]("https://github.com/Orange-OpenSource/hasplayer.js/wiki/Releases Notes")
+* [Releases Notes](https://github.com/Orange-OpenSource/hasplayer.js/wiki/Releases%20Notes)
 * [Roadmap](https://github.com/Orange-OpenSource/hasplayer.js/wiki/Roadmap)
 
 ### Presentation
